@@ -11,7 +11,7 @@ export default function Contact() {
         <div className="panel relative overflow-hidden p-8 sm:p-12">
           <div className="glow absolute inset-0 -z-10 opacity-80" aria-hidden />
           <p className="max-w-2xl text-lg text-muted">
-            I&apos;m graduating in December 2026 and looking for{' '}
+            I&apos;m graduating in May 2027 and looking for{' '}
             <span className="text-fg">new-grad software engineering roles</span>. If you&apos;re hiring, or just
             want to talk about something I&apos;ve built, my inbox is open.
           </p>

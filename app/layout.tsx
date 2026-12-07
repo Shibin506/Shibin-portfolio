@@ -11,7 +11,7 @@ import { Providers } from './providers';
 export const metadata: Metadata = {
   title: 'Shibin Biji Thomas — Software Engineer',
   description:
-    'Software engineer with hands-on AI/ML, full-stack and cloud backend experience as a Software Engineer Intern at LinkedIn and a Software Engineer at Accenture. MS at San Jose State (Dec 2026), open to new-grad roles.',
+    'Software engineer with hands-on AI/ML, full-stack and cloud backend experience as a Software Engineer Intern at LinkedIn and a Software Engineer at Accenture. MS at San Jose State (May 2027), open to new-grad roles.',
   openGraph: {
     title: 'Shibin Biji Thomas — Software Engineer',
     description: 'Software engineer with hands-on AI/ML, full-stack and cloud backend experience at LinkedIn and Accenture.',

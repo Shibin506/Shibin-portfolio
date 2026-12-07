@@ -113,18 +113,18 @@ export const projectsData: Project[] = [
   {
     title: "Minutes — AI Meeting Copilot",
     description: [
-      "Upload a Zoom, Meet or Teams transcript and get a summary, decisions and action items, each linked to the exact transcript timestamp; the model cites segment numbers so timestamps cannot drift.",
-      "Ask questions across all meetings and get streamed answers (server-sent events) with numbered citations, retrieved from an SQLite FTS5 BM25 index.",
-      "Retrieval scores hit@3 = 1.00 on a 20-question eval that runs in CI; fully Dockerized with GitHub Actions."
+      "Built an AI meeting copilot (FastAPI, React + TypeScript) that turns Zoom, Meet or Teams transcripts or audio (Whisper on Groq) into notes, decisions and action items linked to the exact second; a live mode transcribes the microphone in 8-second chunks and refreshes the notes every 30 seconds.",
+      "Answers questions across meetings with hybrid retrieval: SQLite FTS5 BM25 and vector search fused with reciprocal rank fusion, then re-ranked by gpt-oss-20b on Groq; sources carry meeting dates so answers lead with the current plan, cited and streamed over server-sent events. A \"what changed\" timeline tracks decisions that slipped or were reversed across meetings.",
+      "Ships an MCP server (6 tools) for Claude and Cursor, one-click GitHub/Linear issues, .ics calendar and follow-up emails; a 59-question retrieval eval runs in CI, where hybrid search lifts hit@3 from 0.85 to 0.95 on keyword questions and Gemini embeddings lift paraphrased ones from 0.62 to 0.79; 77 tests; deployed on Vercel."
     ],
-    techStack: ["Python", "FastAPI", "SQLite FTS5", "Claude API", "Gemini API", "React", "TypeScript", "Docker", "GitHub Actions"],
+    techStack: ["Python", "FastAPI", "SQLite FTS5", "Hybrid Search", "RAG", "Groq (gpt-oss, Whisper)", "MCP", "React", "TypeScript", "Vercel", "Docker", "GitHub Actions"],
     github: "https://github.com/Shibin506/minutes-ai",
     featured: true,
+    demo: "https://minutes-ai-liard.vercel.app",
     video: "/projects/minutes-demo.mp4",
     videoPoster: "/projects/minutes-demo-poster.jpg",
     videoNote: "🔊 Narrated demo, 1:45 · unmute for the voiceover",
-    videoUrl: "https://youtu.be/X2rIOmC_pgo",
-    demo: ""
+    videoUrl: "https://youtu.be/X2rIOmC_pgo"
   },
   {
     title: "ScreenSensei — On-Screen AI Tutor (Cal Hacks 13.0)",

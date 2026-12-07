@@ -15,7 +15,7 @@ export const educationData: Education[] = [
     degree: "Master of Science in Applied Data Intelligence",
     location: "San Jose, CA",
     startDateText: "January 2025",
-    endDateText: "December 2026 (Expected)",
+    endDateText: "May 2027 (Expected)",
     grade: "3.5 GPA",
     coursework: [
       "Distributed Systems",
